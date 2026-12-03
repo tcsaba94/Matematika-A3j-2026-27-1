@@ -15,3 +15,4 @@
 
 
 # [1. mintazárthelyi](Mintazh1_matA3j.pdf)
+# [2. mintazárthelyi](ZH2_gyakorlo.pdf)
